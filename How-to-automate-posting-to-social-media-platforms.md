@@ -71,3 +71,5 @@ Head on to their pages and check our [the documentation](http://developer.unific
 
 ### Disadvantages
 * As your app scales up, you will need to upgrade to a paid plan.
+
+**Note:** As an investor at Unified Inbox, I can give you an inside information: there are more integrations on their roadmap, including IMAP, Exchange, FullContact, WeChat, Instagram, Google+. You'll thank me later ;)
