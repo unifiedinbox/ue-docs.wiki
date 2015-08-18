@@ -36,6 +36,7 @@ There are many libraries out there that offer nice methods for interacting with 
 ### Disadvantages
 * Each library has a different syntax;
 * Sometimes the libraries stop being maintained;
+* Distracts from focusing on the core product;
 
 
 ## Option 2: Do it your way
@@ -54,6 +55,7 @@ So, have fun reading and building!
 ### Disadvantages
 * High development costs;
 * Maintenance has to be done by you, and you'll have to do it pretty often, as in our days the social media giants are changing their APIs faster than most companies can iterate.
+* Distracts from focusing on the core product;
 
 
 ## Option 3: Use the Unification Engine (recommended)
@@ -71,5 +73,3 @@ Head on to their pages and check our [the documentation](http://developer.unific
 
 ### Disadvantages
 * As your app scales up, you will need to upgrade to a paid plan.
-
-**Note:** As an investor at Unified Inbox, I can give you an inside information: there are more integrations on their roadmap, including IMAP, Exchange, FullContact, WeChat, Instagram, Google+. You'll thank me later ;)
