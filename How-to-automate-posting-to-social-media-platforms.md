@@ -12,6 +12,7 @@ Before we go into this, no matter which option you choose, you have to create ap
 * For Twitter it's a bit simpler. Just go [here](https://apps.twitter.com/app/new), create your app, and make sure you have the "write" permission enabled, so you can post tweets.
 * Creating LinkedIn apps starts [here](https://www.linkedin.com/developer/apps/new).
 
+
 ## Option 1: Use existing libraries
 
 There are many libraries out there that offer nice methods for interacting with social media APIs.
@@ -19,7 +20,7 @@ There are many libraries out there that offer nice methods for interacting with 
 `client.update("I'm tweeting with @gem!")`
 
 * Facebook provides an extensive list of libraries, for the language of your choice. [Check them out!](https://developers.facebook.com/docs/apis-and-sdks)
-* Twitter has also compiled a nice list of liraries [here](https://dev.twitter.com/overview/api/twitter-libraries).
+* Twitter has also compiled a nice list of libraries [here](https://dev.twitter.com/overview/api/twitter-libraries).
 * For LinkedIn, you can use:
   * [Javascript SDK](https://developer.linkedin.com/docs/js-sdk)
   * [Android SDK](https://developer.linkedin.com/docs/android-sdk)
@@ -39,16 +40,34 @@ There are many libraries out there that offer nice methods for interacting with 
 
 ## Option 2: Do it your way
 
-If you're one of those people that prefer doing things their way and not relying on any libraries, 
+If you're one of those people that prefer doing things their way and not relying on any libraries, you can read through the REST API documentations of each social media platform and build your own library/setup to automate posts. This takes a lot longer to get done, but once you have it, it should be easier to maintain and build new features on top of it.
+So, have fun reading and building!
+* [Facebook Graph API](https://developers.facebook.com/docs/graph-api)
+* [Twitter REST API](https://dev.twitter.com/rest/public)
+* [LinkedIn REST API](https://developer.linkedin.com/docs/rest-api)
+
+### Advantages
+* Clean code structure;
+* Easy to maintain;
+* The code is tailored to your app (no unused code);
+
+### Disadvantages
+* High development costs;
+* Maintenance has to be done by you, and you'll have to do it pretty often, as in our days the social media giants are changing their APIs faster than most companies can iterate.
 
 
-until the APIs start to change. Then, maintenance becomes a big pain - especially that recently, the social media giants are changing their APIs faster than most companies iterate.
+## Option 3: Use the Unification Engine (recommended)
 
+There's a company out there that wants to make developers lives easier. It's called Unified Inbox and they have just launched the [Unification Engine](http://unificationengine.com/), which offers a single unified set of APIs for posting to Facebook, Twitter, LinkedIn, Xing and Weibo.
 
-## The ideal solution: Unification Engine
+The Unification Engine API is capable of posting to multiple social media channels with a single API call. You can also add links, images or hashtags to your posts, and never worry about maintaining the code. They do it all for you. It's even free for small projects!
 
-Unified Inbox has just launched the Unification Engine, which offers just that: using a single set of APIs for posting to Facebook, Twitter, LinkedIn, Xing and Weibo. They do all the maintenance, so you can focus on your product.
+Head on to their pages and check our [the documentation](http://developer.unificationengine.com/). You'll be up and running in no time.
 
-Save time and write less code, by using the Unification Engine API. It is capable of posting to multiple social media channels with a single API call. You can also add links, images or hashtags to your posts, and never worry about maintaining the code. They do it all for you.
+### Advantages
+* One API for multiple platforms;
+* No maintenance required;
+* Free for small projects;
 
- 
+### Disadvantages
+* As your app scales up, you will need to upgrade to a paid plan.
